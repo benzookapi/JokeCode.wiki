@@ -1,3 +1,4 @@
 # Joke Code Image Gallery
 
-[aa](https://youtube.com/shorts/FhmYGqhzWsY?si=t_6-QDftwqHj9OHV)
+![Schrodinger's Cat](https://github.com/user-attachments/assets/b2d4e33a-7c54-4e92-9dc3-8a4cacfe7ea2)
+
