@@ -8,3 +8,13 @@
 
 ## Estimation of lifespan
 [Estimation of lifespan](https://github.com/user-attachments/assets/29620717-53c5-4735-ac44-a262d4107a2f)
+
+## Simulation of quantum entanglement between two qubits
+[Simulation of quantum entanglement between two qubits](https://github.com/user-attachments/assets/0853e46c-2370-4cab-ae0a-c5491150b366)
+
+## Simulation of the movement of the Higgs boson in a field
+[Simulation of the movement of the Higgs boson in a field](https://github.com/user-attachments/assets/35644ebe-993d-4313-9fb6-7e8dd4291ffa)
+
+
+
+
