@@ -15,6 +15,8 @@
 ## Simulation of the movement of the Higgs boson in a field
 [Simulation of the movement of the Higgs boson in a field](https://github.com/user-attachments/assets/35644ebe-993d-4313-9fb6-7e8dd4291ffa)
 
+## Function to calculate the probability of becoming a billionaire
+[Function to calculate the probability of becoming a billionaire](https://github.com/user-attachments/assets/443be793-3572-4448-b09a-deb221f20f6c)
 
 
 
