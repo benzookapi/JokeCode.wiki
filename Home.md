@@ -18,5 +18,7 @@
 ## Function to calculate the probability of becoming a billionaire
 [Function to calculate the probability of becoming a billionaire](https://github.com/user-attachments/assets/443be793-3572-4448-b09a-deb221f20f6c)
 
+## Function that predicts how many years from now humanity might become extinct
+[Function that predicts how many years from now humanity might become extinct](https://github.com/user-attachments/assets/8cf2aeb6-dfa4-4e79-a64d-208ab4f293ee)
 
 
